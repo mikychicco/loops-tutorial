@@ -18,4 +18,4 @@
 
 ## How it's built
 
-One HTML file with inline CSS and JavaScript: no build step, no framework, no dependencies. It is served by GitHub Pages straight from `main`, and it respects `prefers-reduced-motion`.
+One HTML file with inline CSS and JavaScript: no build step, no framework, no JavaScript libraries. Only the two typefaces load from Google Fonts. It is served by GitHub Pages straight from `main`, and it respects `prefers-reduced-motion`.
